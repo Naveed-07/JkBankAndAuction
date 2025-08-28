@@ -6,7 +6,7 @@ const { executeQuery, closeConnection } = require('./db'); // Your DB connector
 const app = express();
 const port = 5000;
 
-app.use(cors());
+app.use(cors())
 app.use(bodyParser.json());
 
 // Single client credentials
